@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok bağlantısı</title>
+<style>body{font:16px/1.5 -apple-system,Segoe UI,sans-serif;max-width:640px;margin:40px auto;padding:0 16px}
+textarea{width:100%;height:110px;font:13px monospace}button{font:inherit;padding:8px 14px;margin-top:8px}</style>
+</head><body>
+<h2>TikTok yetkilendirmesi tamamlandı</h2>
+<p>Aşağıdaki adresi kopyalayıp Colab'daki <b>“Dönüş adresini yapıştırın”</b> kutusuna yapıştırın.
+Bu sayfa hiçbir yere veri göndermez.</p>
+<textarea id="u" readonly></textarea><br>
+<button onclick="navigator.clipboard.writeText(document.getElementById('u').value);this.textContent='Kopyalandı ✓'">Kopyala</button>
+<script>document.getElementById('u').value = location.href;</script>
+</body></html>
